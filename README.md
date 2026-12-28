@@ -146,13 +146,13 @@ Configuration parameters:
 
 ## 6. 配置示例 / Configuration Example
 
-`xrobot instance add QDU-Robomaster/SuperPower` 写入的实例，`can_bus` 填写为 BSP 中注册的 CAN 名称：
+`xrobot instance add FHU-RoboMaster/SuperPower` 写入的实例，`can_bus` 填写为 BSP 中注册的 CAN 名称：
 
-An instance written by `xrobot instance add QDU-Robomaster/SuperPower`, with `can_bus` set to a CAN name registered by the BSP:
+An instance written by `xrobot instance add FHU-RoboMaster/SuperPower`, with `can_bus` set to a CAN name registered by the BSP:
 
 ```yaml
 modules:
-  - module: QDU-Robomaster/SuperPower
+  - module: FHU-RoboMaster/SuperPower
     id: super_power
     args:
       - can_bus: can2
