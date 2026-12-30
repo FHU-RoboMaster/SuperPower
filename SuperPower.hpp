@@ -4,7 +4,7 @@
 /* === MODULE MANIFEST V2 ===
 module_description: 超级电容 CAN 通信模块：接收超电状态帧、同步裁判系统功率上限并回发控制帧 / Supercapacitor CAN communication Module that receives the capacitor status frames, synchronizes the referee power limit and sends the control frames
 depends:
-- id: QDU-Robomaster/Referee
+- id: FHU-RoboMaster/Referee
   ref: same-or-dev
 === END MANIFEST === */
 // clang-format on

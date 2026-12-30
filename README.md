@@ -159,22 +159,22 @@ modules:
       - chassis_ref_topic_name: "chassis_ref"
 ```
 
-构造时该 Topic 已存在，因此 `referee_chassis_tp_name` 与 `chassis_ref_topic_name` 相同的 `QDU-Robomaster/Referee` 实例列在本实例之前。
+构造时该 Topic 已存在，因此 `referee_chassis_tp_name` 与 `chassis_ref_topic_name` 相同的 `FHU-RoboMaster/Referee` 实例列在本实例之前。
 
-The Topic exists at construction, so the `QDU-Robomaster/Referee` instance whose `referee_chassis_tp_name` equals `chassis_ref_topic_name` is listed before this instance.
+The Topic exists at construction, so the `FHU-RoboMaster/Referee` instance whose `referee_chassis_tp_name` equals `chassis_ref_topic_name` is listed before this instance.
 
 ## 7. 依赖与硬件 / Dependencies and Hardware
 
 依赖：
 
-- `QDU-Robomaster/Referee`：提供 `Referee::ChassisPack` 类型，并创建本模块订阅的底盘数据 Topic。
+- `FHU-RoboMaster/Referee`：提供 `Referee::ChassisPack` 类型，并创建本模块订阅的底盘数据 Topic。
 - LibXR。
 
 硬件：超级电容控制板，经 Classic CAN（标准帧）连接，CAN 对象通过 `XR_REGISTER` 注册。
 
 Dependencies:
 
-- `QDU-Robomaster/Referee`: provides the `Referee::ChassisPack` type and creates the chassis data Topic subscribed by this Module.
+- `FHU-RoboMaster/Referee`: provides the `Referee::ChassisPack` type and creates the chassis data Topic subscribed by this Module.
 - LibXR.
 
 Hardware: the supercapacitor controller, connected over Classic CAN (standard frames), with the CAN object registered with `XR_REGISTER`.
